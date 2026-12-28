@@ -78,5 +78,3 @@ neo4j-northwind-analysis/
 
 ---
 
-## 📄 Full Report
-For complete Cypher queries, result tables, insights, and PNG visualizations, see **[Report.md](./Report.md)**.
