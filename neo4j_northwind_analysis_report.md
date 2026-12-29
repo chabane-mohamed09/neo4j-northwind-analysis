@@ -320,6 +320,8 @@ OPTIONAL MATCH path2 = (s:Supplier)-[:SUPPLIES]->(p)
 RETURN path, path2
 LIMIT 25;
 ```
+**Visualization:**
+![Northwind Relationship Network](images/northwind_graph_network.png)
 ---
 
 ## 7. Conclusion
