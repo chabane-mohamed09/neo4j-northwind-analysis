@@ -319,6 +319,7 @@ MATCH path = (c:Customer)-[:PURCHASED]->(o:Order)-[:ORDERS]->(p:Product)-[:PART_
 OPTIONAL MATCH path2 = (s:Supplier)-[:SUPPLIES]->(p)
 RETURN path, path2
 LIMIT 25;
+```
 ---
 
 ## 7. Conclusion
