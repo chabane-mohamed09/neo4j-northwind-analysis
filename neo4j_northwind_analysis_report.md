@@ -310,6 +310,17 @@ ORDER BY ProductBoughtByALFKI;
 
 ---
 
+### Q12 — Multi-Entity Relationship Network Visualization
+
+**Objective:** Visualize the end-to-end connected graph linking Customers, Orders, Products, Categories, and Suppliers.
+
+```cypher
+MATCH path = (c:Customer)-[:PURCHASED]->(o:Order)-[:ORDERS]->(p:Product)-[:PART_OF]->(cat:Category)
+OPTIONAL MATCH path2 = (s:Supplier)-[:SUPPLIES]->(p)
+RETURN path, path2
+LIMIT 25;
+---
+
 ## 7. Conclusion
 
 By migrating the 11-file **Northwind** dataset into **Neo4j**, multi-table queries (such as tracing a customer's purchased products across orders and line items) become intuitive pattern traversals instead of complex SQL `JOIN` statements. Every core Cypher concept from *Thinking in Graphs* was successfully executed, validated, and documented with reproducible exports and visualizations.
